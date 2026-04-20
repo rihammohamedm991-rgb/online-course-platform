@@ -1,0 +1,409 @@
+{
+  "info": {
+    "_postman_id": "6d6b41ec-78ba-40be-ac4b-8f8431fd7684",
+    "name": "node project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52818040",
+    "_collection_link": "https://go.postman.co/collection/52818040-6d6b41ec-78ba-40be-ac4b-8f8431fd7684?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Riham\",\r\n     \"email\": \"Riham@test.com\",\r\n     \"password\": \"20012001\",\r\n     \"role\": \"instructor\"\r\n\r\n\r\n} ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTMzMjQ0fQ.7ZcvapwB7YEhcncvvmhdmiJgl2gGd56DUgdTiRXnCa8",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n     \"email\": \"malk@test.com\",\r\n     \"password\": \"20042004\"\r\n\r\n\r\n} ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Courses",
+      "item": [
+        {
+          "name": "Create Course",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTMzMjQ0fQ.7ZcvapwB7YEhcncvvmhdmiJgl2gGd56DUgdTiRXnCa8",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n     \"title\": \"Node.js Course\",\r\n     \"description\": \"Backend Course\"\r\n\r\n\r\n} ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/courses",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "courses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all courses",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "get by search",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "Delete course",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTM0MTc0fQ.0w8QjSnNJKusZUsyhGM0VfiImL-Vz6sJWCp4oW7X4SY",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5000/api/courses",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "courses"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Lesson",
+      "item": [
+        {
+          "name": "Add lesson",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTM0MTc0fQ.0w8QjSnNJKusZUsyhGM0VfiImL-Vz6sJWCp4oW7X4SY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"title\":\"Lesson 1\",\r\n\"content\":\"Intro\",\r\n\"course\": \"69da9b27688a3c3abbff4c20\"\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/lessons",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "lessons"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Lesson",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTM0MTc0fQ.0w8QjSnNJKusZUsyhGM0VfiImL-Vz6sJWCp4oW7X4SY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"title\":\"Lesson 1\",\r\n\"content\":\"Intro\",\r\n\"course\": \"69da9b27688a3c3abbff4c20\"\r\n\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/lessons/69da9b27688a3c3abbff4c20",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "lessons",
+                "69da9b27688a3c3abbff4c20"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete lesson",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTM0MTc0fQ.0w8QjSnNJKusZUsyhGM0VfiImL-Vz6sJWCp4oW7X4SY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"title\":\"Lesson 1\",\r\n\"content\":\"Intro\",\r\n\"course\": \"69da9b27688a3c3abbff4c20\"\r\n\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/lessons",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "lessons"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "student",
+      "item": [
+        {
+          "name": "sign in",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGE5NjgyMmY3YzBmMTVlOThhMzRkYiIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzc1OTM0MTc0fQ.0w8QjSnNJKusZUsyhGM0VfiImL-Vz6sJWCp4oW7X4SY",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Ahmed\",\r\n    \"email\":\"student@test.com\",\r\n    \"password\":\"20062006\",\r\n    \"role\":\"student\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n     \"email\": \"malk@test.com\",\r\n     \"password\": \"20042004\"\r\n\r\n\r\n} ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "enrollments",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGNlZmMwNmM0YzkyNzc2MTM2YTA5NyIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzc2MDg3NTE1fQ.hFyn0t0Skye7vej6FkZgAmZ9ZJLk_p-UqKqgHlAs9Vw",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"courseId\":\"69da9b27688a3c3abbff4c20\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/enrollments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "enrollments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "add comment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZGNlZmMwNmM0YzkyNzc2MTM2YTA5NyIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzc2MDg3NTE1fQ.hFyn0t0Skye7vej6FkZgAmZ9ZJLk_p-UqKqgHlAs9Vw",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"text\":\"Greate lesson!\",\r\n    \"lessonId\":\"69dce9b09e6d682dfc44a27c\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/comments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "comments"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
